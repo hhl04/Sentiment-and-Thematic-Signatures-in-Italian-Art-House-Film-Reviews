@@ -1,0 +1,30 @@
+{
+  "Logistic Regression": {
+    "accuracy": 0.88652,
+    "precision": 0.8827537035569991,
+    "recall": 0.89144,
+    "f1": 0.887075588106516,
+    "average": "binary"
+  },
+  "Multinomial Naive Bayes": {
+    "accuracy": 0.85412,
+    "precision": 0.8631553039625892,
+    "recall": 0.84168,
+    "f1": 0.8522823929685285,
+    "average": "binary"
+  },
+  "Linear SVM": {
+    "accuracy": 0.88684,
+    "precision": 0.8821019359936784,
+    "recall": 0.89304,
+    "f1": 0.8875372689326178,
+    "average": "binary"
+  },
+  "MLP (SVD features)": {
+    "accuracy": 0.8778,
+    "precision": 0.8837870784234051,
+    "recall": 0.87,
+    "f1": 0.8768393469058657,
+    "average": "binary"
+  }
+}

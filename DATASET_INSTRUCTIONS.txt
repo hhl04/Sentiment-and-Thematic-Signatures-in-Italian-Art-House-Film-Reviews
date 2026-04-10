@@ -1,0 +1,47 @@
+IMDb sentiment dataset — how graders/instructors reproduce your results
+========================================================================
+
+The IMDb Large Movie Review Dataset is NOT included in this repository (it is
+~80 MB compressed and expands to many files). Anyone running the full sentiment
+experiment must download it once and point the code at the extracted folder.
+
+Official source (same benchmark as Maas et al., 2011)
+-----------------------------------------------------
+URL: https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz
+
+Direct file name: aclImdb_v1.tar.gz
+
+What to do after download
+-------------------------
+1. Create a folder for data, e.g.  final_project/data/
+
+2. Put the archive in that folder (or download it there).
+
+3. Extract:
+     tar -xzf aclImdb_v1.tar.gz
+
+4. You should have this path (names must match):
+     data/aclImdb/train/pos/
+     data/aclImdb/train/neg/
+     data/aclImdb/test/pos/
+     data/aclImdb/test/neg/
+
+5. Run sentiment pipeline on the official 25K/25K split:
+     python main.py --data_dir data/aclImdb --output_dir outputs_imdb
+
+Citation (for your report)
+--------------------------
+Maas, A. L., et al. (2011). Learning Word Vectors for Sentiment Analysis.
+Proceedings of ACL 2011.
+Dataset page: https://ai.stanford.edu/~amaas/data/sentiment/
+
+Film-identification task
+------------------------
+That task uses synthetic data by default or a CSV you curate; see film_data.py
+and main.py --task film. It does not use aclImdb film titles.
+
+If you zip the project for submission
+--------------------------------------
+- Either omit the extracted aclImdb folder to keep the zip small, and rely on
+  this file + the URL above, OR
+- Include aclImdb only if the course explicitly allows large uploads.
